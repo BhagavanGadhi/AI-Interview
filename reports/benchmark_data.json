@@ -1,0 +1,145 @@
+{
+  "version": "2.0.0",
+  "sessions": [
+    {
+      "score": 8.53,
+      "timestamp": null,
+      "session_id": null
+    },
+    {
+      "score": 8.53,
+      "timestamp": null,
+      "session_id": null
+    },
+    {
+      "score": 7.19,
+      "timestamp": null,
+      "session_id": null
+    },
+    {
+      "score": 7.83,
+      "timestamp": null,
+      "session_id": null
+    },
+    {
+      "score": 7.19,
+      "timestamp": null,
+      "session_id": null
+    },
+    {
+      "score": 7.19,
+      "timestamp": null,
+      "session_id": null
+    },
+    {
+      "score": 7.19,
+      "timestamp": null,
+      "session_id": null
+    },
+    {
+      "score": 7.19,
+      "timestamp": null,
+      "session_id": null
+    },
+    {
+      "score": 7.19,
+      "timestamp": null,
+      "session_id": null
+    },
+    {
+      "score": 7.19,
+      "timestamp": "2026-02-13T20:41:10.509665Z",
+      "session_id": "5e09d4fd-7de2-47e6-b9b0-b00c743c7e1a"
+    },
+    {
+      "score": 8.13,
+      "timestamp": "2026-02-13T20:42:01.162091Z",
+      "session_id": "ed614ab2-40f7-4436-8b51-60df1c45e9f1"
+    },
+    {
+      "score": 7.19,
+      "timestamp": "2026-02-13T20:42:52.211236Z",
+      "session_id": "ec2c4190-f86d-409d-91e2-a379749babc5"
+    },
+    {
+      "score": 7.19,
+      "timestamp": "2026-02-13T20:45:33.282025Z",
+      "session_id": "c18733ca-02e3-41bb-8fcd-4eee6dd0490f"
+    },
+    {
+      "score": 7.19,
+      "timestamp": "2026-02-13T20:53:58.433787Z",
+      "session_id": "bf1250de-460c-41fa-acdc-edbc88bb7dbf"
+    },
+    {
+      "score": 7.19,
+      "timestamp": "2026-02-13T20:56:01.318220Z",
+      "session_id": "43ec9b62-eda1-4de2-bfa6-306ecff14f3b"
+    },
+    {
+      "score": 7.19,
+      "timestamp": "2026-02-14T03:33:23.457773Z",
+      "session_id": "238f35d8-f21d-4074-9e17-1447a6ff7306"
+    },
+    {
+      "score": 7.19,
+      "timestamp": "2026-02-14T03:35:27.376472Z",
+      "session_id": "a98bdfa6-ba10-42aa-b128-9d8aa80c3fce"
+    },
+    {
+      "score": 7.19,
+      "timestamp": "2026-02-14T03:44:35.748099Z",
+      "session_id": "7b9547e1-c08c-4ce8-9c65-c8cb3cfce8b3"
+    },
+    {
+      "score": 7.14,
+      "timestamp": "2026-02-14T03:57:37.651782Z",
+      "session_id": "d27b50bf-d769-4aa6-a35f-18a73cc2c5b4"
+    },
+    {
+      "score": 7.14,
+      "timestamp": "2026-02-14T04:03:06.710979Z",
+      "session_id": "85720e00-5c65-468b-870a-2784fc5f815d"
+    },
+    {
+      "score": 7.14,
+      "timestamp": "2026-02-14T04:08:11.547353Z",
+      "session_id": "b57e81a7-cc73-4544-b434-f819b83f9af3"
+    },
+    {
+      "score": 7.14,
+      "timestamp": "2026-02-14T04:20:16.938772Z",
+      "session_id": "8e28c85f-e223-4e48-8e24-e84c847a5589"
+    },
+    {
+      "score": 7.14,
+      "timestamp": "2026-02-14T04:52:54.695315Z",
+      "session_id": "9459d3cc-075e-4938-912f-37f433c43678"
+    },
+    {
+      "score": 7.14,
+      "timestamp": "2026-02-14T05:08:07.392869Z",
+      "session_id": "f26a0b34-471c-4d48-aa44-c9c84fd9b19c"
+    },
+    {
+      "score": 8.04,
+      "timestamp": "2026-02-14T05:16:51.722497Z",
+      "session_id": "566c9ed5-4d65-43ab-938b-071bd6b468f7"
+    },
+    {
+      "score": 8.0,
+      "timestamp": "2026-02-14T05:16:51.896128Z",
+      "session_id": "acc5f175-a165-49ce-8ddd-0c26781d2a28"
+    },
+    {
+      "score": 7.35,
+      "timestamp": "2026-02-14T05:16:51.994649Z",
+      "session_id": "1c68a164-901e-4327-9b91-a01a4e6587fa"
+    },
+    {
+      "score": 7.92,
+      "timestamp": "2026-02-14T05:28:50.373161Z",
+      "session_id": "d3f10d0e-bab0-4c4a-855b-18a5275ce592"
+    }
+  ]
+}

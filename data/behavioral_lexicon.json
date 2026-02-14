@@ -1,0 +1,79 @@
+{
+  "weak_confidence_phrases": [
+    "i think",
+    "maybe",
+    "kind of",
+    "sort of",
+    "i guess",
+    "probably",
+    "not sure",
+    "i believe",
+    "somewhat",
+    "might be",
+    "perhaps",
+    "i am not certain"
+  ],
+  "ownership_phrases": [
+    "i built",
+    "i developed",
+    "i implemented",
+    "i designed",
+    "i created",
+    "i led",
+    "i managed",
+    "i delivered",
+    "i optimized",
+    "i improved",
+    "i solved",
+    "i took ownership",
+    "i drove"
+  ],
+  "blame_phrases": [
+    "they did not",
+    "my team failed",
+    "because of them",
+    "not my fault",
+    "they were responsible",
+    "others did not",
+    "the manager failed",
+    "the team was bad",
+    "it was their mistake"
+  ],
+  "negative_tone_words": [
+    "problem",
+    "issue",
+    "difficult",
+    "failed",
+    "mistake",
+    "error",
+    "bad",
+    "struggle",
+    "blocked",
+    "frustrating",
+    "conflict",
+    "delay"
+  ],
+  "impact_verbs": [
+    "improved",
+    "optimized",
+    "increased",
+    "reduced",
+    "enhanced",
+    "delivered",
+    "achieved",
+    "boosted",
+    "scaled",
+    "automated",
+    "accelerated",
+    "stabilized",
+    "streamlined"
+  ],
+  "leadership_indicators": [
+    "mentored",
+    "guided",
+    "coordinated",
+    "facilitated",
+    "owned roadmap",
+    "stakeholder alignment"
+  ]
+}

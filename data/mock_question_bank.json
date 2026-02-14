@@ -1,0 +1,18 @@
+{
+  "Software Engineer": {
+    "Fresher": [
+      "Tell me about yourself.",
+      "Explain one technical project and your exact contribution.",
+      "How do you debug a production issue?",
+      "Describe a time you faced a challenge in a team.",
+      "Why should we hire you for this role?"
+    ],
+    "Experienced": [
+      "Describe a scalable system you designed.",
+      "How do you balance delivery speed with code quality?",
+      "Tell me about a failure and what you learned.",
+      "How do you mentor junior engineers?",
+      "Explain an architecture decision and trade-offs."
+    ]
+  }
+}

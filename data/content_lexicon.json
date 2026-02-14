@@ -1,0 +1,88 @@
+{
+  "star_keywords": {
+    "situation": [
+      "in my college",
+      "during my internship",
+      "in my final year",
+      "in a project",
+      "in my previous role",
+      "at my company"
+    ],
+    "task": [
+      "my task was",
+      "i was responsible",
+      "i needed to",
+      "the goal was",
+      "the requirement was"
+    ],
+    "action": [
+      "i implemented",
+      "i developed",
+      "i designed",
+      "i built",
+      "i created",
+      "i optimized",
+      "i refactored"
+    ],
+    "result": [
+      "as a result",
+      "which improved",
+      "which increased",
+      "which reduced",
+      "we achieved",
+      "this led to",
+      "resulted in"
+    ]
+  },
+  "logical_connectors": [
+    "because",
+    "therefore",
+    "however",
+    "then",
+    "finally",
+    "so that",
+    "moreover",
+    "in addition",
+    "on the other hand",
+    "as a result"
+  ],
+  "technical_words": [
+    "algorithm",
+    "database",
+    "api",
+    "backend",
+    "frontend",
+    "model",
+    "architecture",
+    "optimization",
+    "deployment",
+    "scalability",
+    "microservices",
+    "machine learning",
+    "system design",
+    "ci/cd",
+    "test automation",
+    "containerization",
+    "observability"
+  ],
+  "generic_phrases": [
+    "i am studying",
+    "my name is",
+    "thank you",
+    "i am interested",
+    "hardworking",
+    "self motivated",
+    "quick learner",
+    "team player"
+  ],
+  "quantified_units": [
+    "%",
+    "ms",
+    "seconds",
+    "minutes",
+    "hours",
+    "users",
+    "requests",
+    "transactions"
+  ]
+}

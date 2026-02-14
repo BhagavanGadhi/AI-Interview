@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+.venv/
+.env
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Runtime outputs
+reports/final_report*.json
+transcripts/output.txt
+
+# Large media artifacts
+*.mp4
+*.wav
+*.mkv
+*.avi

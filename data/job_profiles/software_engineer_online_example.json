@@ -1,0 +1,27 @@
+{
+  "profile_name": "software_engineer_online_example",
+  "job_role": "Software Engineer",
+  "experience_level": "Fresher",
+  "interview_type": "Technical",
+  "source_urls": {
+    "job_description": "https://www.indeed.com/hire/job-description/software-engineer",
+    "skills_reference": "https://www.coursera.org/articles/software-engineer-job-description"
+  },
+  "job_description": "Design, build, test, and maintain reliable software features. Collaborate with cross-functional teams, participate in code reviews, debug production issues, and improve system performance and scalability. Follow engineering standards, write clean and documented code, and contribute to continuous delivery and quality practices.",
+  "required_skills": [
+    "Python",
+    "Java",
+    "Data Structures",
+    "Algorithms",
+    "Object-Oriented Programming",
+    "SQL",
+    "Git",
+    "Testing",
+    "Debugging",
+    "REST API",
+    "Linux",
+    "Agile",
+    "DevOps",
+    "Communication"
+  ]
+}
